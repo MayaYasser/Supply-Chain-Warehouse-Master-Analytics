@@ -19,3 +19,9 @@ This project simulates real-world supply chain data engineering tasks. The goal 
 ## 📈 Next Steps
 * Importing the clean master dataset into Tableau.
 * Building interactive dashboards to monitor stock levels, turnover rates, and regional sales distribution.
+## Task 3: Data Cleaning & Text Preprocessing
+In this task, the supply chain dataset was cleaned and prepared for analysis using Python and Pandas:
+- Removed duplicate rows to maintain data integrity.
+- Handled missing values.
+- Built a text preprocessing function to convert text to lowercase, remove URLs, and strip out special characters/emojis.
+- Standardized the dataset into a clean format and saved it as `cleaned_supply_chain_data.csv`.

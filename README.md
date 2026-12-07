@@ -25,3 +25,8 @@ In this task, the supply chain dataset was cleaned and prepared for analysis usi
 - Handled missing values.
 - Built a text preprocessing function to convert text to lowercase, remove URLs, and strip out special characters/emojis.
 - Standardized the dataset into a clean format and saved it as `cleaned_supply_chain_data.csv`.
+## Task 4: Exploratory Data Analysis (EDA)
+In this task, exploratory data analysis was performed to uncover early patterns, insights, and data characteristics:
+- **Dataset Overview:** Verified data types, missing values, and summary statistics using Python (`pandas`, `matplotlib`, `seaborn`).
+- **Distribution Analysis:** Analyzed numerical metrics and categorical features across product lines.
+- **Key Insights:** Identified data trends, verified structural integrity, and laid the groundwork for feature engineering and advanced predictive modeling.

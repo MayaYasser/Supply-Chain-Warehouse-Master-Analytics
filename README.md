@@ -30,3 +30,8 @@ In this task, exploratory data analysis was performed to uncover early patterns,
 - **Dataset Overview:** Verified data types, missing values, and summary statistics using Python (`pandas`, `matplotlib`, `seaborn`).
 - **Distribution Analysis:** Analyzed numerical metrics and categorical features across product lines.
 - **Key Insights:** Identified data trends, verified structural integrity, and laid the groundwork for feature engineering and advanced predictive modeling.
+## Task 5: Feature Engineering
+In this task, engineered features were created from the cleaned dataset to support downstream modeling and analytics:
+- **Engagement & Metric Ratios:** Computed combined engagement totals and ratios where applicable.
+- **Text & Structural Features:** Extracted text length/word count indicators to capture content characteristics.
+- **Model-Ready Output:** Structured the updated dataset for feature selection and predictive modeling (`engineered_supply_chain_data.csv`).

@@ -35,3 +35,8 @@ In this task, engineered features were created from the cleaned dataset to suppo
 - **Engagement & Metric Ratios:** Computed combined engagement totals and ratios where applicable.
 - **Text & Structural Features:** Extracted text length/word count indicators to capture content characteristics.
 - **Model-Ready Output:** Structured the updated dataset for feature selection and predictive modeling (`engineered_supply_chain_data.csv`).
+## Task 6: Building the Prediction Model
+In this task, a predictive modeling workflow was implemented on the engineered dataset:
+- **Train/Test Split:** Divided numeric features and target labels into training and testing sets.
+- **Model Training:** Trained a `RandomForestClassifier` to predict target outcomes.
+- **Model Evaluation:** Evaluated accuracy and classification metrics to establish a baseline model.

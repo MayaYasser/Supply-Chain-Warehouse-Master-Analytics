@@ -40,3 +40,12 @@ In this task, a predictive modeling workflow was implemented on the engineered d
 - **Train/Test Split:** Divided numeric features and target labels into training and testing sets.
 - **Model Training:** Trained a `RandomForestClassifier` to predict target outcomes.
 - **Model Evaluation:** Evaluated accuracy and classification metrics to establish a baseline model.
+## Task 7: Cross-Product Comparison & Genre Insights
+In this task, performance signals and key features were compared across groups/products to distinguish universal drivers from category-specific patterns:
+- **Cross-Group Aggregation:** Summarized mean, dispersion, and volume across product/category segments (`cross_product_comparison.py`).
+- **Signal Comparison:** Identified consistent vs. varying indicators to guide cross-product benchmarking.
+
+## Task 8: Unified Genre-Level Success Framework
+In this task, features and model signals were consolidated into a single scoring framework (`unified_success_framework.py`):
+- **Feature Normalization:** Scaled key numeric indicators onto a unified range for fair comparison.
+- **Composite Readiness Score:** Built a standardized `0–100` readiness score and tier classification (`Low`, `Medium`, `High`) to evaluate candidates consistently.

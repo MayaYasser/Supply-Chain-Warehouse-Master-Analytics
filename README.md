@@ -49,3 +49,8 @@ In this task, performance signals and key features were compared across groups/p
 In this task, features and model signals were consolidated into a single scoring framework (`unified_success_framework.py`):
 - **Feature Normalization:** Scaled key numeric indicators onto a unified range for fair comparison.
 - **Composite Readiness Score:** Built a standardized `0–100` readiness score and tier classification (`Low`, `Medium`, `High`) to evaluate candidates consistently.
+## Task 9: Final Report, Documentation & Presentation
+Consolidated the end-to-end workflow—from data cleaning and feature engineering to predictive modeling, cross-product comparison, and the unified scoring framework—into `FINAL_REPORT.md` and supporting repository documentation.
+
+## Task 10: Final Submission, Review & Reflection
+Completed the final repository quality check, prepared walkthrough notes for mentor review, and documented individual growth and takeaways in `REFLECTION_AND_SUBMISSION.md`.
